@@ -1,4 +1,18 @@
-// Your bot's behaviour. Add commands here; grammY's docs (grammy.dev) cover
+bot.command("prices", async (ctx) => {
+  const prices = `
+💎 FAST DANAT — НАРХИ АЛМОС
+
+110 💎 — 9.50 сомонӣ
+310 💎 — 28 сомонӣ
+526 💎 — 50 сомонӣ
+1056 💎 — 90 сомонӣ
+2180 💎 — 175 сомонӣ
+5600 💎 — 435 сомонӣ
+
+Барои фармоиш ба администратор муроҷиат кунед.
+`;
+  await ctx.reply(prices);
+});// Your bot's behaviour. Add commands here; grammY's docs (grammy.dev) cover
 // keyboards, sessions, files, inline queries and everything else.
 
 import { InlineKeyboard } from "grammy"
